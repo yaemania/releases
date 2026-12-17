@@ -68,7 +68,7 @@ function ficus() {
 }
 
 function fixemder() {
-    $vg('[style="z-index: 201;"], [style="z-index: 199;"],body div.wrapper_header .the_header, body div.wrapper_header .vs_v9_header_right, [class*="active"][style*="z-index: 10000"][aria-labelledby*="vs_modal_v9_title_1"]').each(function() {
+    $vg('.vs_stream_extendedinfo_box, .vsm_player33_bottom, .vsm_player33_header, [class*="vsm_player33_tooltip"], .vsm_player33_debug, .vsm_player33_airplay_screen, [style="z-index: 201;"], [style="z-index: 199;"],body div.wrapper_header .the_header, body div.wrapper_header .vs_v9_header_right, [class*="active"][style*="z-index: 10000"][aria-labelledby*="vs_modal_v9_title_1"]').each(function() {
         $vg(this).remove();
     });
 }
